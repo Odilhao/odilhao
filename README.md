@@ -41,8 +41,8 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 - [Update Foreman 5.1 context tag to RC2](https://github.com/theforeman/candlepin-oci-images/pull/140) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (open)
 - [Update Foreman 5.1 context tag to RC2](https://github.com/theforeman/pulp-oci-images/pull/174) on [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) (open)
 - [Update Foreman 5.1 release tags to RC2](https://github.com/theforeman/theforeman-rel-eng-konflux/pull/69) on [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) (closed)
-- [Use the pinned Foreman base image for nightly builds](https://github.com/theforeman/foreman-oci-images/pull/149) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
-- [Use the pinned Foreman base image for 5.1 builds](https://github.com/theforeman/foreman-oci-images/pull/150) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
+- [Use the pinned Foreman base image for nightly builds](https://github.com/theforeman/candlepin-oci-images/pull/131) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
+- [Use the pinned Foreman base image for 5.1 builds](https://github.com/theforeman/candlepin-oci-images/pull/130) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
 
 #### 📜 My recent blog posts
 
