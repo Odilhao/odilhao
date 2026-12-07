@@ -41,13 +41,13 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 - [Update Foreman 5.1 context tag to RC2](https://github.com/theforeman/candlepin-oci-images/pull/140) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (open)
 - [Update Foreman 5.1 context tag to RC2](https://github.com/theforeman/pulp-oci-images/pull/174) on [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) (open)
 - [Update Foreman 5.1 release tags to RC2](https://github.com/theforeman/theforeman-rel-eng-konflux/pull/69) on [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) (closed)
-- [Use the pinned Foreman base image for nightly builds](https://github.com/theforeman/foreman-oci-images/pull/149) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
-- [Use the pinned Foreman base image for 5.1 builds](https://github.com/theforeman/foreman-oci-images/pull/150) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
+- [Use the pinned Foreman base image for nightly builds](https://github.com/theforeman/candlepin-oci-images/pull/131) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
+- [Use the pinned Foreman base image for 5.1 builds](https://github.com/theforeman/candlepin-oci-images/pull/130) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
 
 #### 📜 My recent blog posts
 
-- [Desmontando uma TV Box Comprometida](https://odilon.dev/2026/11/07/desmontando-uma-tv-box-comprometida/) (4w ago)
-- [Taking Apart a Compromised TV Box](https://odilon.dev/2026/11/07/tv-box-forensics-what-i-found/) (4w ago)
+- [Desmontando uma TV Box Comprometida](https://odilon.dev/2026/11/07/desmontando-uma-tv-box-comprometida/) (1mo ago)
+- [Taking Apart a Compromised TV Box](https://odilon.dev/2026/11/07/tv-box-forensics-what-i-found/) (1mo ago)
 - [O Que um App de IPTV "Grátis" Faz na Sua Rede](https://odilon.dev/2026/11/06/o-que-um-app-de-iptv-gratis-faz-na-sua-rede/) (1mo ago)
 - [What a "Free IPTV" App Does to Your Home Network](https://odilon.dev/2026/11/06/what-a-free-iptv-app-does-to-your-home-network/) (1mo ago)
 - [Using Container Images to Run your Desktop](https://odilon.dev/2024/10/29/building-a-desktop-with-bootc/) (2y ago)
