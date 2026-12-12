@@ -6,20 +6,20 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 
 #### 👷 Check out what I'm currently working on
 
-- [theforeman/foreman-mcp-server](https://github.com/theforeman/foreman-mcp-server) — 14 events ([commits](https://github.com/theforeman/foreman-mcp-server/commits?author=Odilhao) · [activity](https://github.com/theforeman/foreman-mcp-server/issues?q=updated:>@today-30d+author:Odilhao))
+- [theforeman/foreman-mcp-server](https://github.com/theforeman/foreman-mcp-server) — 15 events ([commits](https://github.com/theforeman/foreman-mcp-server/commits?author=Odilhao) · [activity](https://github.com/theforeman/foreman-mcp-server/issues?q=updated:>@today-30d+author:Odilhao))
+- [Odilhao/foreman-mcp-server](https://github.com/Odilhao/foreman-mcp-server) — 2 events ([commits](https://github.com/Odilhao/foreman-mcp-server/commits?author=Odilhao) · [activity](https://github.com/Odilhao/foreman-mcp-server/issues?q=updated:>@today-30d+author:Odilhao))
 - [theforeman/foreman-packaging](https://github.com/theforeman/foreman-packaging) — 12 events ([commits](https://github.com/theforeman/foreman-packaging/commits?author=Odilhao) · [activity](https://github.com/theforeman/foreman-packaging/issues?q=updated:>@today-30d+author:Odilhao))
-- [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 78 events ([commits](https://github.com/theforeman/foreman-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/foreman-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
+- [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 77 events ([commits](https://github.com/theforeman/foreman-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/foreman-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [Odilhao/candlepin-oci-images](https://github.com/Odilhao/candlepin-oci-images) — 12 events ([commits](https://github.com/Odilhao/candlepin-oci-images/commits?author=Odilhao) · [activity](https://github.com/Odilhao/candlepin-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [Odilhao/pulp-oci-images](https://github.com/Odilhao/pulp-oci-images) — 15 events ([commits](https://github.com/Odilhao/pulp-oci-images/commits?author=Odilhao) · [activity](https://github.com/Odilhao/pulp-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [Odilhao/foreman-oci-images](https://github.com/Odilhao/foreman-oci-images) — 23 events ([commits](https://github.com/Odilhao/foreman-oci-images/commits?author=Odilhao) · [activity](https://github.com/Odilhao/foreman-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) — 12 events ([commits](https://github.com/theforeman/theforeman-rel-eng-konflux/commits?author=Odilhao) · [activity](https://github.com/theforeman/theforeman-rel-eng-konflux/issues?q=updated:>@today-30d+author:Odilhao))
-- [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) — 29 events ([commits](https://github.com/theforeman/candlepin-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/candlepin-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 
 #### 🔥 Most active projects
 
 - [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 9 commits, 14 PRs, 3 reviews
-- [theforeman/foreman](https://github.com/theforeman/foreman) — 0 commits, 21 PRs, 0 reviews
-- [theforeman/jenkins-jobs](https://github.com/theforeman/jenkins-jobs) — 7 commits, 6 PRs, 1 reviews
+- [theforeman/foreman](https://github.com/theforeman/foreman) — 0 commits, 17 PRs, 0 reviews
+- [theforeman/jenkins-jobs](https://github.com/theforeman/jenkins-jobs) — 7 commits, 5 PRs, 1 reviews
 - [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 3 commits, 8 PRs, 0 reviews
 - [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) — 7 commits, 4 PRs, 0 reviews
 
@@ -42,7 +42,7 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 - [Update Foreman 5.1 context tag to RC2](https://github.com/theforeman/candlepin-oci-images/pull/140) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (open)
 - [Update Foreman 5.1 context tag to RC2](https://github.com/theforeman/pulp-oci-images/pull/174) on [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) (open)
 - [Update Foreman 5.1 release tags to RC2](https://github.com/theforeman/theforeman-rel-eng-konflux/pull/69) on [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) (closed)
-- [Use the pinned Foreman base image for nightly builds](https://github.com/theforeman/foreman-oci-images/pull/149) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
+- [Use the pinned Foreman base image for nightly builds](https://github.com/theforeman/candlepin-oci-images/pull/131) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
 
 #### 📜 My recent blog posts
 
