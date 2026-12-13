@@ -19,7 +19,7 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 
 - [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 9 commits, 14 PRs, 3 reviews
 - [theforeman/foreman](https://github.com/theforeman/foreman) — 0 commits, 17 PRs, 0 reviews
-- [theforeman/jenkins-jobs](https://github.com/theforeman/jenkins-jobs) — 7 commits, 5 PRs, 1 reviews
+- [theforeman/jenkins-jobs](https://github.com/theforeman/jenkins-jobs) — 6 commits, 5 PRs, 1 reviews
 - [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 3 commits, 8 PRs, 0 reviews
 - [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) — 7 commits, 4 PRs, 0 reviews
 
