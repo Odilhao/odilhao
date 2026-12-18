@@ -6,20 +6,20 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 
 #### 👷 Check out what I'm currently working on
 
-- [Odilhao/cargolock2rpm](https://github.com/Odilhao/cargolock2rpm) — 4 events ([commits](https://github.com/Odilhao/cargolock2rpm/commits?author=Odilhao) · [activity](https://github.com/Odilhao/cargolock2rpm/issues?q=updated:>@today-30d+author:Odilhao))
+- [theforeman/pulpcore-packaging](https://github.com/theforeman/pulpcore-packaging) — 39 events ([commits](https://github.com/theforeman/pulpcore-packaging/commits?author=Odilhao) · [activity](https://github.com/theforeman/pulpcore-packaging/issues?q=updated:>@today-30d+author:Odilhao))
+- [Odilhao/cargolock2rpm](https://github.com/Odilhao/cargolock2rpm) — 5 events ([commits](https://github.com/Odilhao/cargolock2rpm/commits?author=Odilhao) · [activity](https://github.com/Odilhao/cargolock2rpm/issues?q=updated:>@today-30d+author:Odilhao))
+- [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 9 events ([commits](https://github.com/theforeman/foreman-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/foreman-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 8 events ([commits](https://github.com/theforeman/pulp-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/pulp-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
-- [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) — 8 events ([commits](https://github.com/theforeman/candlepin-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/candlepin-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
-- [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 7 events ([commits](https://github.com/theforeman/foreman-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/foreman-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
+- [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) — 10 events ([commits](https://github.com/theforeman/candlepin-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/candlepin-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
+- [Odilhao/pulp-oci-images](https://github.com/Odilhao/pulp-oci-images) — 3 events ([commits](https://github.com/Odilhao/pulp-oci-images/commits?author=Odilhao) · [activity](https://github.com/Odilhao/pulp-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [Odilhao/foreman-oci-images](https://github.com/Odilhao/foreman-oci-images) — 3 events ([commits](https://github.com/Odilhao/foreman-oci-images/commits?author=Odilhao) · [activity](https://github.com/Odilhao/foreman-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [Odilhao/candlepin-oci-images](https://github.com/Odilhao/candlepin-oci-images) — 2 events ([commits](https://github.com/Odilhao/candlepin-oci-images/commits?author=Odilhao) · [activity](https://github.com/Odilhao/candlepin-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
-- [Odilhao/pulp-oci-images](https://github.com/Odilhao/pulp-oci-images) — 2 events ([commits](https://github.com/Odilhao/pulp-oci-images/commits?author=Odilhao) · [activity](https://github.com/Odilhao/pulp-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
-- [theforeman/forklift](https://github.com/theforeman/forklift) — 3 events ([commits](https://github.com/theforeman/forklift/commits?author=Odilhao) · [activity](https://github.com/theforeman/forklift/issues?q=updated:>@today-30d+author:Odilhao))
 
 #### 🔥 Most active projects
 
 - [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 10 commits, 17 PRs, 0 reviews
-- [theforeman/pulpcore-packaging](https://github.com/theforeman/pulpcore-packaging) — 20 commits, 4 PRs, 0 reviews
-- [Odilhao/cargolock2rpm](https://github.com/Odilhao/cargolock2rpm) — 18 commits, 0 PRs, 0 reviews
+- [theforeman/pulpcore-packaging](https://github.com/theforeman/pulpcore-packaging) — 20 commits, 5 PRs, 0 reviews
+- [Odilhao/cargolock2rpm](https://github.com/Odilhao/cargolock2rpm) — 19 commits, 0 PRs, 0 reviews
 - [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 4 commits, 11 PRs, 0 reviews
 - [theforeman/jenkins-jobs](https://github.com/theforeman/jenkins-jobs) — 6 commits, 5 PRs, 0 reviews
 
@@ -33,6 +33,7 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 
 #### 🔨 My recent Pull Requests
 
+- [Update python-cryptography to 51.0.1 with per-crate vendoring](https://github.com/theforeman/pulpcore-packaging/pull/3498) on [theforeman/pulpcore-packaging](https://github.com/theforeman/pulpcore-packaging) (open)
 - [Run required foreman 5.0 CI on every pull request](https://github.com/theforeman/foreman-oci-images/pull/191) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
 - [Run required candlepin 5.0 CI on every pull request](https://github.com/theforeman/candlepin-oci-images/pull/179) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
 - [Run required pulp 5.0 CI on every pull request](https://github.com/theforeman/pulp-oci-images/pull/198) on [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) (closed)
@@ -42,7 +43,6 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 - [Run required Foreman and Proxy master checks on every PR](https://github.com/theforeman/foreman-oci-images/pull/189) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
 - [Run required Candlepin master checks on every PR](https://github.com/theforeman/candlepin-oci-images/pull/177) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
 - [Run required Pulp master CI checks on every pull request](https://github.com/theforeman/pulp-oci-images/pull/196) on [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) (closed)
-- [Fix OpenTelemetry exporter RPM dependency closure](https://github.com/theforeman/pulpcore-packaging/pull/3490) on [theforeman/pulpcore-packaging](https://github.com/theforeman/pulpcore-packaging) (closed)
 
 #### 📜 My recent blog posts
 
