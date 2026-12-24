@@ -17,11 +17,11 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 
 #### 🔥 Most active projects
 
-- [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 10 commits, 20 PRs, 0 reviews
+- [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 10 commits, 17 PRs, 0 reviews
 - [theforeman/pulpcore-packaging](https://github.com/theforeman/pulpcore-packaging) — 20 commits, 5 PRs, 0 reviews
 - [Odilhao/cargolock2rpm](https://github.com/Odilhao/cargolock2rpm) — 19 commits, 0 PRs, 0 reviews
-- [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 4 commits, 12 PRs, 0 reviews
 - [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) — 9 commits, 6 PRs, 0 reviews
+- [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 4 commits, 9 PRs, 0 reviews
 
 #### 🌱 My latest projects
 
