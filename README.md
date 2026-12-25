@@ -12,16 +12,16 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 - [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) — 12 events ([commits](https://github.com/theforeman/candlepin-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/candlepin-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 17 events ([commits](https://github.com/theforeman/pulp-oci-images/commits?author=Odilhao) · [activity](https://github.com/theforeman/pulp-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) — 4 events ([commits](https://github.com/theforeman/theforeman-rel-eng-konflux/commits?author=Odilhao) · [activity](https://github.com/theforeman/theforeman-rel-eng-konflux/issues?q=updated:>@today-30d+author:Odilhao))
+- [Odilhao/pulp-oci-images](https://github.com/Odilhao/pulp-oci-images) — 6 events ([commits](https://github.com/Odilhao/pulp-oci-images/commits?author=Odilhao) · [activity](https://github.com/Odilhao/pulp-oci-images/issues?q=updated:>@today-30d+author:Odilhao))
 - [theforeman/foreman-packaging](https://github.com/theforeman/foreman-packaging) — 6 events ([commits](https://github.com/theforeman/foreman-packaging/commits?author=Odilhao) · [activity](https://github.com/theforeman/foreman-packaging/issues?q=updated:>@today-30d+author:Odilhao))
-- [SatelliteQE/robottelo](https://github.com/SatelliteQE/robottelo) — 2 events ([commits](https://github.com/SatelliteQE/robottelo/commits?author=Odilhao) · [activity](https://github.com/SatelliteQE/robottelo/issues?q=updated:>@today-30d+author:Odilhao))
 
 #### 🔥 Most active projects
 
-- [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 10 commits, 17 PRs, 0 reviews
 - [theforeman/pulpcore-packaging](https://github.com/theforeman/pulpcore-packaging) — 20 commits, 5 PRs, 0 reviews
+- [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) — 10 commits, 11 PRs, 0 reviews
 - [Odilhao/cargolock2rpm](https://github.com/Odilhao/cargolock2rpm) — 19 commits, 0 PRs, 0 reviews
-- [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) — 9 commits, 6 PRs, 0 reviews
-- [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 4 commits, 9 PRs, 0 reviews
+- [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) — 4 commits, 5 PRs, 0 reviews
+- [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) — 2 commits, 5 PRs, 0 reviews
 
 #### 🌱 My latest projects
 
