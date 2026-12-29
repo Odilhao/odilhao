@@ -35,8 +35,8 @@ I'm Odilon, a sysadmin that works as Software Engineer at Red Hat working in a r
 
 - [Release Katello 5.1.0](https://github.com/theforeman/theforeman-rel-eng/pull/636) on [theforeman/theforeman-rel-eng](https://github.com/theforeman/theforeman-rel-eng) (closed)
 - [Use Foreman 5.1.1 image tag](https://github.com/theforeman/pulp-oci-images/pull/210) on [theforeman/pulp-oci-images](https://github.com/theforeman/pulp-oci-images) (closed)
-- [Use Foreman 5.1.1 image tag](https://github.com/theforeman/candlepin-oci-images/pull/189) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
 - [Publish Foreman 5.1.1 image tag](https://github.com/theforeman/foreman-oci-images/pull/211) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
+- [Use Foreman 5.1.1 image tag](https://github.com/theforeman/candlepin-oci-images/pull/189) on [theforeman/candlepin-oci-images](https://github.com/theforeman/candlepin-oci-images) (closed)
 - [Set Foreman 5.1 GA image tags](https://github.com/theforeman/theforeman-rel-eng-konflux/pull/71) on [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) (closed)
 - [Add RPM lock refresh to shared Renovate preset](https://github.com/theforeman/theforeman-rel-eng-konflux/pull/70) on [theforeman/theforeman-rel-eng-konflux](https://github.com/theforeman/theforeman-rel-eng-konflux) (closed)
 - [Refresh Foreman 5.1 RPM lockfiles](https://github.com/theforeman/foreman-oci-images/pull/200) on [theforeman/foreman-oci-images](https://github.com/theforeman/foreman-oci-images) (closed)
